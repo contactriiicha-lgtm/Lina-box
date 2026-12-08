@@ -337,7 +337,7 @@ h1, h2, h3, .brand-name, .lid-logo, .front-brand-stamp {
 .hero-box-photo img {
   display: block;
   width: 100%;
-  aspect-ratio: 4 / 3;
+  aspect-ratio: 2688/1513;
   object-fit: cover;
 }
 
