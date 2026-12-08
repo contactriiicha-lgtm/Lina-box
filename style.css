@@ -331,14 +331,14 @@ h1, h2, h3, .brand-name, .lid-logo, .front-brand-stamp {
   border-radius: var(--radius-lg);
   border: 1px solid var(--border-soft);
   box-shadow: var(--shadow-card);
-  background: var(--bg-white);
+  background: var(--bg-cream);
 }
 
 .hero-box-photo img {
   display: block;
   width: 100%;
   aspect-ratio: 16 / 9;
-  object-fit: cover;
+  object-fit: contain;
 }
 
 .luxury-card {
