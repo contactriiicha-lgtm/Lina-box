@@ -1,4 +1,4 @@
-const WHATSAPP_NUMBER = "212722032124";
+const WHATSAPP_NUMBER = "212722032122";
 const BOX_PRICE_DH = 219;
 const GOOGLE_SCRIPT_URL = "https://script.google.com/macros/s/AKfycbx8xBuZZ00SJZUHw-1sMjHK7bJQST9m_VtiGJkpGlyIk10Jo1pwhdPCH7rn7Pdi_wgpXg/exec";
 
